@@ -35,4 +35,4 @@ The font is DejaVu Sans; its license is next to it, in `src/graphical/SFML/asset
 
 ---
 
-School project at Epitech (France). More projects: [hedibannour.com](https://hedibannour.com/#projects)
+School project at Epitech (France). More projects: [hedibannour.com](https://hedibannour.com/projects/)
